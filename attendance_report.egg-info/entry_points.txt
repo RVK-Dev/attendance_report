@@ -1,0 +1,2 @@
+[console_scripts]
+attendance-report = attendance_report.cli:main
